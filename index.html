@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raja Travels | Premium Travel & Car Rentals</title>
+    <meta name="description" content="Raja Travels offers safe, reliable, and premium car rental and tour packages across Andhra Pradesh, Karnataka, and Tamil Nadu. Book Bolero, Traveller, Mini Bus, Sedan, or Full Bus today.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="main-header" id="header">
+        <div class="container header-container">
+            <div class="logo-area">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                    </svg>
+                </div>
+                <span class="logo-text">RAJA <span class="highlight">TRAVELS</span></span>
+            </div>
+            
+            <nav class="desktop-nav">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#states" class="nav-link">Destinations</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#booking" class="nav-link">Book Taxi</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="header-cta">
+                <a href="tel:8074358925" class="btn btn-phone" id="header-call-btn">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                    <span>Call Now</span>
+                </a>
+            </div>
+
+            <button class="mobile-menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-nav-overlay" id="mobile-nav">
+        <nav class="mobile-nav-links">
+            <a href="#hero" class="mobile-nav-link">Home</a>
+            <a href="#states" class="mobile-nav-link">Destinations</a>
+            <a href="#services" class="mobile-nav-link">Services</a>
+            <a href="#booking" class="mobile-nav-link">Book Taxi</a>
+            <a href="#contact" class="mobile-nav-link">Contact</a>
+            <a href="tel:8074358925" class="btn btn-phone btn-block mt-4" id="mobile-overlay-call-btn">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mr-2">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                Call +91 80743 58925
+            </a>
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="hero-background-gradient"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-badge">⭐ Royal & Safe Travel Experience</span>
+                <h1 class="hero-title">Raja Travels</h1>
+                <p class="hero-tagline">"Safe Journey, Our Promise"</p>
+                <p class="hero-desc">Your trusted travel partner offering premium, reliable, and comfortable rides across Andhra Pradesh, Karnataka, and Tamil Nadu. Available 24/7 for all your journeys.</p>
+                
+                <div class="hero-actions">
+                    <a href="#booking" class="btn btn-primary" id="hero-book-btn">Book Your Ride</a>
+                    <a href="tel:8074358925" class="btn btn-secondary" id="hero-call-btn">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        Call +91 80743 58925
+                    </a>
+                </div>
+
+                <!-- Live Travel States Grid -->
+                <div class="states-quicklinks" id="states">
+                    <div class="quicklink-card state-ap" data-state="Andhra">
+                        <div class="card-inner">
+                            <div class="state-indicator">AP</div>
+                            <h3>Andhra Pradesh</h3>
+                            <p>Tirupati, Vijayawada, Vizag & more</p>
+                            <span class="explore-link">Select Route &rarr;</span>
+                        </div>
+                    </div>
+                    <div class="quicklink-card state-ka" data-state="Karnataka">
+                        <div class="card-inner">
+                            <div class="state-indicator">KA</div>
+                            <h3>Karnataka</h3>
+                            <p>Bangalore, Mysore, Mangalore & more</p>
+                            <span class="explore-link">Select Route &rarr;</span>
+                        </div>
+                    </div>
+                    <div class="quicklink-card state-tn" data-state="Tamilnadu">
+                        <div class="card-inner">
+                            <div class="state-indicator">TN</div>
+                            <h3>Tamil Nadu</h3>
+                            <p>Chennai, Vellore, Madurai & more</p>
+                            <span class="explore-link">Select Route &rarr;</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">What We Do Best</span>
+                <h2 class="section-title">Our Premium Services</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1: Temple Tours -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <!-- Temple / Pagoda SVG Icon -->
+                        <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2L2 7h20L12 2zM4 11v11M8 11v11M12 11v11M16 11v11M20 11v11M2 22h20"/>
+                        </svg>
+                    </div>
+                    <h3>Temple Tours</h3>
+                    <p>Hassle-free pilgrimages to Tirumala-Tirupati, Kanipakam, Kalahasti, Golden Temple (Vellore), and major temples across South India.</p>
+                </div>
+
+                <!-- Service 2: Weddings -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <!-- Wedding rings/hearts SVG Icon -->
+                        <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22a5 5 0 1 0 0-10 5 5 0 0 0 0 10zM12 10a5 5 0 1 0 0-10 5 5 0 0 0 0 10z"/>
+                            <path d="M6 12a6 6 0 0 1 12 0"/>
+                        </svg>
+                    </div>
+                    <h3>Weddings & Events</h3>
+                    <p>Make your special day memorable with premium cars, comfortable buses, and coordinated group transportation for guests.</p>
+                </div>
+
+                <!-- Service 3: Tour Packages -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <!-- Compass/Map SVG Icon -->
+                        <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
+                        </svg>
+                    </div>
+                    <h3>Tour Packages</h3>
+                    <p>Tailor-made weekend gateways and multi-day holiday tours for families and corporate groups across AP, Karnataka, and Tamil Nadu.</p>
+                </div>
+
+                <!-- Service 4: Emergency Travel -->
+                <div class="service-card highlight-card">
+                    <div class="service-icon">
+                        <!-- Emergency Siren/Shield SVG Icon -->
+                        <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            <line x1="12" y1="8" x2="12" y2="12"/>
+                            <line x1="12" y1="16" x2="12.01" y2="16"/>
+                        </svg>
+                    </div>
+                    <h3>Emergency Travel</h3>
+                    <p>Urgent family visits, hospital transport, or last-minute flights? Count on our 24/7 ready fleet and responsive, safe drivers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Banner / Tagline -->
+    <section class="tagline-banner">
+        <div class="container tagline-container">
+            <div class="tagline-badge">Our Commitment</div>
+            <h2>Safe Journey, Our Promise</h2>
+            <p>Every vehicle in our fleet is thoroughly sanitized, safety-checked, and driven by background-verified, experienced local drivers who know the routes inside out.</p>
+            <div class="safety-features">
+                <div class="feature-item">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="20 6 9 17 4 12"/>
+                    </svg>
+                    <span>GPS Monitored</span>
+                </div>
+                <div class="feature-item">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="20 6 9 17 4 12"/>
+                    </svg>
+                    <span>24/7 Customer Support</span>
+                </div>
+                <div class="feature-item">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="20 6 9 17 4 12"/>
+                    </svg>
+                    <span>Professional Drivers</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section class="booking-section" id="booking">
+        <div class="container">
+            <div class="booking-grid">
+                
+                <!-- Left Column: Callout and Fleet list -->
+                <div class="booking-info">
+                    <span class="subtitle">Quick & Easy</span>
+                    <h2>Book Your Ride</h2>
+                    <p class="desc">Fill out the booking form, and we'll instantly check vehicle availability and coordinate details. Submitting the form will open WhatsApp to secure your booking instantly!</p>
+                    
+                    <div class="fleet-showcase">
+                        <h3>Our Premium Fleet</h3>
+                        
+                        <div class="fleet-list">
+                            <div class="fleet-item">
+                                <div class="fleet-icon">🚙</div>
+                                <div class="fleet-details">
+                                    <h4>Mahindra Bolero</h4>
+                                    <p>Rugged & comfortable, perfect for rugged roads (7 Seater)</p>
+                                </div>
+                            </div>
+                            <div class="fleet-item">
+                                <div class="fleet-icon">🚐</div>
+                                <div class="fleet-details">
+                                    <h4>Force Traveller</h4>
+                                    <p>Ideal for families & group tours (12 - 17 Seater)</p>
+                                </div>
+                            </div>
+                            <div class="fleet-item">
+                                <div class="fleet-icon">🚌</div>
+                                <div class="fleet-details">
+                                    <h4>Mini Bus</h4>
+                                    <p>Excellent for medium groups & events (21 - 25 Seater)</p>
+                                </div>
+                            </div>
+                            <div class="fleet-item">
+                                <div class="fleet-icon">🚗</div>
+                                <div class="fleet-details">
+                                    <h4>Sedan (Dzire/Etios)</h4>
+                                    <p>Premium, smooth, and fuel-efficient travel (4 Seater)</p>
+                                </div>
+                            </div>
+                            <div class="fleet-item">
+                                <div class="fleet-icon">🚍</div>
+                                <div class="fleet-details">
+                                    <h4>Full Luxury Bus</h4>
+                                    <p>Perfect for weddings, corporate events & large groups (40+ Seater)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Interactive Booking Form -->
+                <div class="booking-form-wrapper">
+                    <form id="booking-form" class="booking-form">
+                        <h3 class="form-title">Enter Travel Details</h3>
+                        
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="cust-name">Full Name <span class="required">*</span></label>
+                                <div class="input-wrapper">
+                                    <span class="input-icon">👤</span>
+                                    <input type="text" id="cust-name" name="name" placeholder="Your Name" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="cust-phone">Phone Number <span class="required">*</span></label>
+                                <div class="input-wrapper">
+                                    <span class="input-icon">📞</span>
+                                    <input type="tel" id="cust-phone" name="phone" placeholder="10-digit Mobile Number" pattern="[0-9]{10}" title="Please enter a valid 10-digit phone number" required>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="from-loc">From Location <span class="required">*</span></label>
+                                <div class="input-wrapper">
+                                    <span class="input-icon">📍</span>
+                                    <input type="text" id="from-loc" name="from_location" placeholder="Departure City/Town" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="to-loc">To Location <span class="required">*</span></label>
+                                <div class="input-wrapper">
+                                    <span class="input-icon">🏁</span>
+                                    <input type="text" id="to-loc" name="to_location" placeholder="Destination City/Town" required>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="travel-date">Date & Time <span class="required">*</span></label>
+                                <div class="input-wrapper">
+                                    <span class="input-icon">📅</span>
+                                    <input type="datetime-local" id="travel-date" name="travel_date" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="passenger-count">Number of Passengers <span class="required">*</span></label>
+                                <div class="input-wrapper">
+                                    <span class="input-icon">👥</span>
+                                    <input type="number" id="passenger-count" name="passengers" placeholder="No. of travelers" min="1" max="100" required>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="route-selector">State/Route <span class="required">*</span></label>
+                                <div class="input-wrapper">
+                                    <span class="input-icon">🗺️</span>
+                                    <select id="route-selector" name="route" required>
+                                        <option value="" disabled selected>Select Route</option>
+                                        <option value="Andhra">Andhra Pradesh</option>
+                                        <option value="Karnataka">Karnataka</option>
+                                        <option value="Tamilnadu">Tamil Nadu</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="vehicle-selector">Vehicle Type <span class="required">*</span></label>
+                                <div class="input-wrapper">
+                                    <span class="input-icon">🚗</span>
+                                    <select id="vehicle-selector" name="vehicle" required>
+                                        <option value="" disabled selected>Select Vehicle</option>
+                                        <option value="Bolero">Bolero (7-Seater SUV)</option>
+                                        <option value="Traveller">Traveller (12-17 Seater)</option>
+                                        <option value="Mini Bus">Mini Bus (21-25 Seater)</option>
+                                        <option value="Sedan">Sedan (4-Seater Dzire/Etios)</option>
+                                        <option value="Full Bus">Full Luxury Bus (40+ Seater)</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="special-req">Special Requirements / Landmark</label>
+                            <div class="input-wrapper">
+                                <span class="input-icon">📝</span>
+                                <textarea id="special-req" name="requirements" rows="3" placeholder="Any specific stops, round trip details, extra luggage requirements, or directions..."></textarea>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-submit" id="submit-booking-btn">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" class="mr-2">
+                                <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.457L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.966a9.774 9.774 0 0 0-6.979-2.879c-5.438 0-9.865 4.37-9.87 9.802-.001 1.772.467 3.5 1.356 5.025l-.993 3.627 3.737-.97.01-.006zm11.233-7.532c-.3-.149-1.771-.864-2.046-.963-.274-.1-.474-.15-.674.15-.2.3-.774.963-.949 1.162-.175.2-.35.224-.65.074-1.259-.628-2.083-1.08-2.908-2.478-.22-.375-.22-.725-.074-.875.133-.135.3-.349.45-.524.15-.175.2-.3.3-.499.1-.2.05-.375-.025-.524-.075-.15-.674-1.602-.924-2.199-.243-.587-.49-.508-.674-.517-.175-.008-.375-.01-.574-.01s-.525.074-.8.374c-.275.3-1.049 1.013-1.049 2.47 0 1.457 1.074 2.864 1.224 3.062.15.2 2.113 3.197 5.118 4.478.715.305 1.272.486 1.707.623.718.226 1.372.194 1.889.118.577-.087 1.772-.716 2.022-1.408.25-.692.25-1.286.175-1.409-.074-.124-.275-.198-.574-.347z"/>
+                            </svg>
+                            Confirm Booking via WhatsApp
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacts / Call Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Get in Touch</span>
+                <h2 class="section-title">Contact Raja Travels</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="contact-grid">
+                
+                <!-- Contact card: Call numbers -->
+                <div class="contact-card border-glow">
+                    <div class="contact-icon bg-gold">
+                        <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                    </div>
+                    <h3>Direct Call Support</h3>
+                    <p>Click any button below to instantly dial and call us directly for rapid booking or inquiry.</p>
+                    
+                    <div class="call-buttons-group">
+                        <a href="tel:8074358925" class="btn btn-phone btn-large" id="main-call-btn-1">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" class="mr-2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                            Call Primary: 8074358925
+                        </a>
+                        <a href="tel:8074358925" class="btn btn-phone btn-large btn-alt" id="main-call-btn-2">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" class="mr-2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                            Call Support: 8074358925
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Contact card: Address details -->
+                <div class="contact-card">
+                    <div class="contact-icon bg-orange">
+                        <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                    </div>
+                    <h3>Head Office Address</h3>
+                    <p class="address-text">
+                        <strong>Raja Travels Office</strong><br>
+                        Gowakanapalli (Village & Post),<br>
+                        Kadiri, Sri Sathya Sai District,<br>
+                        Andhra Pradesh, India
+                    </p>
+                    
+                    <a href="https://maps.google.com/?q=Gowakanapalli+Kadiri+Sri+Sathya+Sai+Andhra+Pradesh" target="_blank" rel="noopener noreferrer" class="btn-text" id="directions-btn">
+                        Get Directions on Google Maps &rarr;
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="logo-area">
+                        <div class="logo-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <span class="logo-text">RAJA <span class="highlight">TRAVELS</span></span>
+                    </div>
+                    <p class="footer-desc">Your ultimate travel companion in South India. Offering safe, secure, and luxury vehicle solutions for families, weddings, pilgrimages, and events.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Navigation</h4>
+                    <ul>
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#states">Destinations</a></li>
+                        <li><a href="#services">Our Services</a></li>
+                        <li><a href="#booking">Book Now</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-services">
+                    <h4>Travel Coverage</h4>
+                    <ul>
+                        <li>Andhra Pradesh Tours</li>
+                        <li>Karnataka Rentals</li>
+                        <li>Tamil Nadu Trips</li>
+                        <li>Tirupati Temple Packages</li>
+                        <li>Wedding Luxury Fleet</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Raja Travels. All rights reserved. | Tagline: "Safe Journey, Our Promise"</p>
+                <p class="developer-note">Premium Dark Design by Antigravity</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp/Call for mobile quick actions -->
+    <div class="mobile-quick-actions">
+        <a href="tel:8074358925" class="action-btn call-action" aria-label="Call Raja Travels">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+        </a>
+        <a href="https://wa.me/918074358925" target="_blank" rel="noopener noreferrer" class="action-btn whatsapp-action" aria-label="Chat on WhatsApp">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.457L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.966a9.774 9.774 0 0 0-6.979-2.879c-5.438 0-9.865 4.37-9.87 9.802-.001 1.772.467 3.5 1.356 5.025l-.993 3.627 3.737-.97.01-.006zm11.233-7.532c-.3-.149-1.771-.864-2.046-.963-.274-.1-.474-.15-.674.15-.2.3-.774.963-.949 1.162-.175.2-.35.224-.65.074-1.259-.628-2.083-1.08-2.908-2.478-.22-.375-.22-.725-.074-.875.133-.135.3-.349.45-.524.15-.175.2-.3.3-.499.1-.2.05-.375-.025-.524-.075-.15-.674-1.602-.924-2.199-.243-.587-.49-.508-.674-.517-.175-.008-.375-.01-.574-.01s-.525.074-.8.374c-.275.3-1.049 1.013-1.049 2.47 0 1.457 1.074 2.864 1.224 3.062.15.2 2.113 3.197 5.118 4.478.715.305 1.272.486 1.707.623.718.226 1.372.194 1.889.118.577-.087 1.772-.716 2.022-1.408.25-.692.25-1.286.175-1.409-.074-.124-.275-.198-.574-.347z"/>
+            </svg>
+        </a>
+    </div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
